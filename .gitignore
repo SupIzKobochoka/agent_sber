@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+data/raw/
+data/run_result.json
+faiss_index/
+*.sqlite
+*.db
+.gigachat_*
+
+*.md
+!README.md
+!docs/*.md
+
+# Отчёты о прогонах (демо-артефакты для защиты)
+!reports/run_report.md
